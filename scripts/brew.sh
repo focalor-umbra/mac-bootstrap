@@ -48,12 +48,9 @@ formulas=(
   fzf
   gardener/tap/gardenctl-v2
   git
-  git-remote-codecommit
   gleam
   go
   golangci-lint
-  gradle
-  gradle-completion
   helm
   jq
   k9s
@@ -62,7 +59,6 @@ formulas=(
   kubelogin
   kustomize
   lazygit
-  lima
   lua
   luarocks
   markdownlint-cli2
@@ -88,7 +84,6 @@ formulas=(
   slides
   sops
   starship
-  swagger-codegen
   switchaudio-osx
   talosctl
   hashicorp/tap/terraform
@@ -118,7 +113,6 @@ casks=(
   font-fira-code-nerd-font
   font-sketchybar-app-font
   localsend
-  obs
   obsidian
   raycast
   rectangle

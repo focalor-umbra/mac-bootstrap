@@ -13,7 +13,6 @@ stow_dotfiles() {
 		".config/starship"
 		".config/wezterm"
 		".config/yazi"
-		".hammerspoon"
 	)
 
 	info "Removing existing config files"
